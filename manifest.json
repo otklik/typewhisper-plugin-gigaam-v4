@@ -1,0 +1,19 @@
+{
+  "id": "com.local.gigaam-v4",
+  "locality": "local",
+  "name": "GigaAM v4 (Local CPU)",
+  "version": "1.0.0",
+  "minHostVersion": "1.3.0",
+  "author": "otklik",
+  "description": "Local Russian and English speech-to-text with GigaAM v4 RNN-T (int8 ONNX) on CPU with low thread usage and no GPU/VRAM.",
+  "descriptions": {
+    "ru": "Локальное распознавание речи (RU + EN) на GigaAM v4 RNN-T (int8 ONNX) на CPU с минимальной нагрузкой и без VRAM."
+  },
+  "categories": [
+    "transcription"
+  ],
+  "isLocal": true,
+  "requiresApiKey": false,
+  "assemblyName": "TypeWhisper.Plugin.GigaAmV4.dll",
+  "pluginClass": "TypeWhisper.Plugin.GigaAmV4.GigaAmV4Plugin"
+}
